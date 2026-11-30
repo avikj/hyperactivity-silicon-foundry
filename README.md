@@ -76,4 +76,4 @@ If you also have `yosys` and the open-source SkyWater 130nm Liberty file (`sky13
 
 Every file in this repository is checksummed in [`SHA256SUMS.txt`](./SHA256SUMS.txt) and directly reproducible from `avikj/hyperactivity` commit `e211d839c` (`./build/cubical`).
 
-For commercial silicon IP licensing, custom ASIC/FPGA co-design, or foundry MPW collaboration: **root@hyperactivity.ai** · [https://hyperactivity.ai/silicon](https://hyperactivity.ai/silicon)
+Licensed under Apache-2.0 (`LICENSE`). For custom ASIC/FPGA co-design or foundry MPW collaboration: **root@hyperactivity.ai** · [https://hyperactivity.ai/silicon](https://hyperactivity.ai/silicon)
